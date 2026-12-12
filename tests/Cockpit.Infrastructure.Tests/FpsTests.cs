@@ -103,6 +103,16 @@ public class PresentMonTrackerTests
     }
 
     [Fact]
+    public void Tracker_AfterDispose_NeverStarts()
+    {
+        var t = NewTracker();
+        t.Dispose();
+        t.Track(4242);
+        Assert.Empty(_runner.StartedArgs);
+        Assert.Null(t.Current());
+    }
+
+    [Fact]
     public void Tracker_SamePid_DoesNotRestart()
     {
         var t = NewTracker();

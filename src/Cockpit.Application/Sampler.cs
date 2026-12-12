@@ -53,7 +53,9 @@ public sealed class Sampler
         ApplySettings(settings);
     }
 
-    public TimeSpan CurrentPeriod => _hidden ? HiddenPeriod : TimeSpan.FromMilliseconds(_settings.RefreshMs);
+    public TimeSpan CurrentPeriod => _hidden ? HiddenPeriod : TimeSpan.FromMilliseconds(Math.Clamp(_settings.RefreshMs, MinRefreshMs, MaxRefreshMs));
+
+    public const int MinRefreshMs = 250, MaxRefreshMs = 2000;
 
     public void SetHidden(bool hidden) => _hidden = hidden;
 
@@ -218,11 +220,18 @@ public sealed class Sampler
             Push(HistoryKeys.NetSend(n.Name), n.SendMbps);
         }
 
+        // Devices that disappeared (USB drive, adapter) stop being pushed: age their series out, then drop the key.
+        foreach (var (key, q) in _history.ToList())
+        {
+            while (q.Count > 0 && q.Peek().At <= now - HistoryWindow) q.Dequeue();
+            if (q.Count == 0) _history.Remove(key);
+        }
+
         void Push(string key, double? value)
         {
             if (!_history.TryGetValue(key, out var q)) _history[key] = q = new();
-            q.Enqueue((now, value));
-            while (q.Peek().At <= now - HistoryWindow) q.Dequeue();
+            // One decimal is plenty for a chart and keeps the per-frame JSON small.
+            q.Enqueue((now, value is double v ? Math.Round(v, 1) : null));
         }
     }
 

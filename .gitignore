@@ -6,3 +6,4 @@ ui/dist/
 *.user
 .vs/
 TestResults/
+*.tsbuildinfo

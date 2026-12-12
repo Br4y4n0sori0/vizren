@@ -136,4 +136,16 @@ public class LhmMapperTests
         Assert.Empty(s.Fans);
         Assert.Empty(s.Networks);
     }
+    [Fact]
+    public void Map_HybridGraphics_PicksGpuWithMostVram()
+    {
+        var samples = new List<SensorSample>
+        {
+            new("GpuAmd", "AMD Radeon(TM) Graphics", "SmallData", "GPU Memory Total", 512),
+            new("GpuAmd", "AMD Radeon(TM) Graphics", "Temperature", "GPU Core", 45),
+            new("GpuNvidia", "NVIDIA GeForce RTX 4070", "SmallData", "GPU Memory Total", 12282),
+            new("GpuNvidia", "NVIDIA GeForce RTX 4070", "Temperature", "GPU Core", 62),
+        };
+        Assert.Equal(62, LhmMapper.Map(samples, Stats).Gpu.TempC);
+    }
 }

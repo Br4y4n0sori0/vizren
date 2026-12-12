@@ -81,7 +81,11 @@ public sealed class ScheduledTaskStartup(string exePath) : IStartupRegistrar
             RedirectStandardOutput = true,
             RedirectStandardError = true,
         })!;
-        p.WaitForExit(10_000);
-        return p.HasExited ? p.ExitCode : -1;
+        // Drain output so schtasks never blocks on a full pipe.
+        _ = p.StandardOutput.ReadToEndAsync();
+        _ = p.StandardError.ReadToEndAsync();
+        if (p.WaitForExit(10_000)) return p.ExitCode;
+        try { p.Kill(); } catch { }
+        return -1;
     }
 }

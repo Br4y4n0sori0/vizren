@@ -193,4 +193,38 @@ public class SamplerTests
         Assert.Equal(43, _fps.Tracked);
         Assert.Equal("Doom.exe", _sink.Last.ModeTag);
     }
+    [Theory]
+    [InlineData(0, 250)]
+    [InlineData(-5, 250)]
+    [InlineData(100000, 2000)]
+    [InlineData(1000, 1000)]
+    public void RefreshMs_IsClampedTo250To2000(int requested, int expectedMs)
+    {
+        var s = NewSampler(Settings.Default with { RefreshMs = requested });
+        Assert.Equal(TimeSpan.FromMilliseconds(expectedMs), s.CurrentPeriod);
+    }
+
+    [Fact]
+    public void RemovedDisk_HistoryDropsAfterWindow()
+    {
+        var s = NewSampler();
+        var disk = new DiskReading("USB", 10, 1, 5, null, null);
+        _sensors.Set();
+        _sensors.Snapshot = _sensors.Snapshot with { Disks = [disk] };
+        TickFor(s, 2);
+        Assert.True(_sink.Last.History.ContainsKey(HistoryKeys.DiskRead("USB")));
+        _sensors.Snapshot = _sensors.Snapshot with { Disks = [] };
+        TickFor(s, 61);
+        Assert.False(_sink.Last.History.ContainsKey(HistoryKeys.DiskRead("USB")));
+        Assert.True(_sink.Last.History.ContainsKey(HistoryKeys.Cpu));
+    }
+
+    [Fact]
+    public void History_IsRoundedToOneDecimal()
+    {
+        var s = NewSampler();
+        _sensors.Set(cpuLoad: 33.333333);
+        s.Tick();
+        Assert.Equal(33.3, _sink.Last.History[HistoryKeys.Cpu][^1]);
+    }
 }
