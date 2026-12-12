@@ -173,3 +173,38 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .dev{width:100%;text-align:left;font:inherit;color:inherit}
 .big .maxlabel{position:absolute;top:.5cqw;left:.7cqw;font-size:.8cqw;color:var(--dim)}
 .mini svg{width:100%;height:100%;display:block}
+
+/* settings drawer controls */
+.app.settings .scrim{pointer-events:auto}
+.drawer{gap:1.2cqw}
+.drawer-body{flex:1;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:1.4cqw;padding-right:.4cqw}
+.drawer-actions{display:flex;justify-content:flex-end;gap:.8cqw}
+.sr{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.opt{cursor:pointer;position:relative}
+.opt .sr:focus-visible + .sw{outline:2px solid var(--ice);outline-offset:2px}
+select.chip{font:inherit;font-size:.95cqw;cursor:pointer;outline:none}
+select.chip option{background:#0a0e14}
+fieldset.thr{border:0;min-width:0}
+.thr .vals{display:flex;gap:.6cqw}
+.num-field{display:flex;align-items:center;gap:.3cqw;font-size:.8cqw;color:var(--dim)}
+.num-field input{width:3.6cqw;font:inherit;font-size:.95cqw;color:var(--text);background:#121925;border:1px solid #1f2836;border-radius:.3cqw;padding:.15cqw .35cqw;text-align:right}
+.num-field input:focus{outline:1px solid var(--ice)}
+.thr .err{grid-column:1/-1;font-size:.8cqw;color:var(--hot);letter-spacing:.04em}
+.thr .hint{grid-column:1/-1;font-size:.8cqw;color:var(--dim);line-height:1.4}
+.seg{display:flex;gap:.2cqw;padding:.15cqw;border:1px solid var(--line);border-radius:.4cqw}
+.seg button{font-size:.8cqw;padding:.2cqw .6cqw;border-radius:.3cqw;color:var(--dim)}
+.seg button.on{background:#101824;color:var(--ice)}
+button.primary{font:600 .95cqw var(--ui);letter-spacing:.08em;padding:.5cqw 1.2cqw;border-radius:.4cqw;background:var(--ice);color:#001018}
+button.primary:disabled{opacity:.35;cursor:not-allowed}
+button.ghost{font:600 .95cqw var(--ui);padding:.5cqw 1cqw;border-radius:.4cqw;color:var(--dim)}
+button.ghost:hover{color:#fff;background:#121822}
+
+/* driver notice */
+.notice{position:absolute;left:50%;bottom:14.2cqw;transform:translateX(-50%);display:flex;align-items:center;gap:1.2cqw;padding:.9cqw 1.4cqw;
+  background:rgba(10,14,20,.92);border:1px solid #23415a;border-radius:.6cqw;font-size:.95cqw;color:#c3ccd9;z-index:4;backdrop-filter:blur(6px);animation:rise .5s ease both}
+.notice div{display:flex;flex-direction:column;gap:.2cqw}
+.notice b{color:#fff;font-weight:600}
+.notice span{color:var(--dim)}
+.scrim{z-index:6}
+.drawer{z-index:7}
+.num-field input{width:4.4cqw}
