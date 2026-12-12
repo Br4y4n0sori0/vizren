@@ -1,0 +1,5 @@
+Application,ProcessID,SwapChainAddress,PresentRuntime,SyncInterval,PresentFlags,AllowsTearing,PresentMode,FrameType,CPUStartTime,FrameTime,CPUBusy,CPUWait,GPULatency,GPUTime,GPUBusy,GPUWait,DisplayLatency,DisplayedTime
+Cyberpunk2077.exe,4242,0x000001,DXGI,0,512,1,Hardware: Independent Flip,Application,1000.000,8.333,6.1,2.2,3.0,7.9,7.5,0.4,15.2,8.333
+Cyberpunk2077.exe,4242,0x000001,DXGI,0,512,1,Hardware: Independent Flip,Application,1008.333,8.333,6.0,2.3,3.1,7.8,7.4,0.5,15.1,8.333
+Cyberpunk2077.exe,4242,0x000001,DXGI,0,512,1,Hardware: Independent Flip,Application,1016.666,NA,6.0,2.3,3.1,7.8,7.4,0.5,NA,NA
+Cyberpunk2077.exe,4242,0x000001,DXGI,0,512,1,Hardware: Independent Flip,Application,1033.333,16.667,6.0,2.3,3.1,7.8,7.4,0.5,15.1,16.667
