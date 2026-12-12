@@ -39,6 +39,17 @@ public class PresentMonCsvParserTests
     }
 
     [Fact]
+    public void Parser_PresentMon261Header_Supported()
+    {
+        var p = new PresentMonCsvParser();
+        Assert.False(p.TryParse("warning: PresentMon requires elevated privilege in order to query processes that are", out _));
+        p.TryParse("Application,ProcessID,SwapChainAddress,PresentRuntime,SyncInterval,PresentFlags,AllowsTearing,PresentMode,CPUStartTime,FrameTime,CPUBusy,CPUWait,GPULatency,GPUTime,GPUBusy,GPUWait,DisplayLatency,DisplayedTime,AnimationError,AnimationTime,MsFlipDelay,AllInputToPhotonLatency,ClickToPhotonLatency", out _);
+        Assert.True(p.TryParse("game.exe,10,0x1,DXGI,0,0,1,Hardware: Independent Flip,1500.5,6.944,5,1,2,6,6,0,12,6.944,0,0,0,NA,NA", out var f));
+        Assert.Equal(6.944, f.FrameTimeMs, 3);
+        Assert.Equal(TimeSpan.FromMilliseconds(1500.5), f.Timestamp);
+    }
+
+    [Fact]
     public void Parser_DataBeforeHeader_IsIgnored() =>
         Assert.False(new PresentMonCsvParser().TryParse("game.exe,1,2.5,10.0", out _));
 }
@@ -76,7 +87,11 @@ public class PresentMonTrackerTests
     {
         var t = NewTracker();
         t.Track(4242);
-        Assert.Contains("4242", Assert.Single(_runner.StartedArgs));
+        var args = Assert.Single(_runner.StartedArgs);
+        Assert.Contains("--process_id 4242", args);
+        Assert.Contains("--output_stdout", args);
+        Assert.Contains("--no_console_stats", args);
+        Assert.Contains("--v2_metrics", args);
     }
 
     [Fact]

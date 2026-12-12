@@ -9,7 +9,7 @@ A hardware monitor for a second screen that shows only what matters: temperature
 - Microsoft Edge WebView2 Runtime (included with Windows 11)
 - Administrator rights (the app asks on start; sensors and FPS capture need them)
 - [PawnIO](https://pawnio.eu/) driver for CPU temperature, CPU power and motherboard fans. Without it, everything else works and the app shows a notice. Cockpit never installs it for you.
-- For FPS: `PresentMon.exe` (console build) in `src/Cockpit.Host/tools/` before building. Without it, FPS shows `--`.
+- FPS uses the bundled PresentMon 2.6.1 console build (`src/Cockpit.Host/tools/PresentMon.exe`, Intel, MIT). If it is blocked or missing, FPS shows `--`.
 
 ## Build
 
