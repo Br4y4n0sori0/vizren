@@ -1,0 +1,13 @@
+:root {
+  --bg: #040609;
+  --panel: #0a0e14;
+  --line: #151c27;
+  --dim: #5d6a7e;
+  --text: #dfe7f2;
+  --ice: #59e3ff;
+  --ok: #3dffa8;
+  --warn: #ffb238;
+  --hot: #ff3157;
+  --display: "Michroma", "Chakra Petch", sans-serif;
+  --ui: "Chakra Petch", "Segoe UI", sans-serif;
+}
