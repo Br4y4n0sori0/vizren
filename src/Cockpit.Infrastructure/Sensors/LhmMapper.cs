@@ -56,8 +56,12 @@ public static partial class LhmMapper
     private static List<SensorSample> PickGpu(List<SensorSample> all)
     {
         var gpus = all.Where(s => s.HardwareType.StartsWith("Gpu", StringComparison.Ordinal)).GroupBy(s => s.HardwareName).ToList();
-        var discrete = gpus.FirstOrDefault(g => g.First().HardwareType != "GpuIntel") ?? gpus.FirstOrDefault();
-        return discrete?.ToList() ?? [];
+        // Hybrid graphics: the card with the most dedicated memory is the one games run on.
+        var best = gpus
+            .OrderByDescending(g => Find(g.ToList(), "SmallData", "GPU Memory Total") ?? 0)
+            .ThenBy(g => g.First().HardwareType == "GpuIntel" ? 1 : 0)
+            .FirstOrDefault();
+        return best?.ToList() ?? [];
     }
 
     private static GpuReading MapGpu(List<SensorSample> gpu)

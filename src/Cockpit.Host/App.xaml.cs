@@ -28,6 +28,7 @@ public partial class App
     private DispatcherTimer? _visibilityTimer;
     private bool _hidden;
     private bool _exiting;
+    private volatile bool _launchEnabled;
 
     protected override async void OnStartup(StartupEventArgs e)
     {
@@ -42,13 +43,14 @@ public partial class App
 
         _settings = _store.Load();
         _startup = new ScheduledTaskStartup(Environment.ProcessPath!);
+        _ = Task.Run(() => _launchEnabled = SafeStartupEnabled());   // schtasks is slow: keep it off the UI thread
 
         _window = new MainWindow { Topmost = _settings.AlwaysOnTop };
         RestorePlacement(_window, _settings);
         _bridge = new WebBridge(Dispatcher, () => _window.Core);
         WireBridge();
 
-        _tray = new TrayIcon(ShowWindow, SetTopMost, ExitApp, _settings.AlwaysOnTop);
+        _tray = new TrayIcon(ShowWindow, SetTopMostFromTray, ExitApp, _settings.AlwaysOnTop);
         _instance.ListenForActivation(() => Dispatcher.InvokeAsync(ShowWindow));
 
         _window.StateChanged += (_, _) =>
@@ -65,7 +67,19 @@ public partial class App
         };
         _window.Show();
 
-        await _window.InitializeWebAsync(_bridge.OnMessage);
+        try
+        {
+            await _window.InitializeWebAsync(_bridge.OnMessage);
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show(
+                "Cockpit could not start its display (Microsoft Edge WebView2 Runtime missing or broken).\n\n" +
+                "Install the WebView2 Runtime from Microsoft and start Cockpit again.\n\n" + ex.Message,
+                "Cockpit", MessageBoxButton.OK, MessageBoxImage.Error);
+            ExitApp();
+            return;
+        }
 
         _sensors = new LhmSensorSource();
         var presentMon = Path.Combine(AppContext.BaseDirectory, "tools", "PresentMon.exe");
@@ -97,7 +111,7 @@ public partial class App
     {
         _bridge!.Ready += () =>
         {
-            _bridge.Send("settings", _settings with { LaunchWithWindows = SafeStartupEnabled() });
+            _bridge.Send("settings", _settings with { LaunchWithWindows = _launchEnabled });
             _bridge.Send("monitors", Forms.Screen.AllScreens.Select((s, i) => new
             {
                 deviceName = s.DeviceName,
@@ -122,10 +136,15 @@ public partial class App
     {
         var monitorChanged = incoming.MonitorDeviceName != _settings.MonitorDeviceName;
         _settings = incoming with { Placement = _settings.Placement };
-        if (SafeStartupEnabled() != incoming.LaunchWithWindows)
+        if (_launchEnabled != incoming.LaunchWithWindows)
         {
-            try { _startup!.SetEnabled(incoming.LaunchWithWindows); }
-            catch (Exception ex) { Debug.WriteLine(ex); }
+            var want = incoming.LaunchWithWindows;
+            _ = Task.Run(() =>
+            {
+                try { _startup!.SetEnabled(want); }
+                catch (Exception ex) { Debug.WriteLine(ex); }
+                _launchEnabled = SafeStartupEnabled();
+            });
         }
         SetTopMost(incoming.AlwaysOnTop);
         lock (_samplerGate) _sampler?.ApplySettings(_settings);
@@ -136,6 +155,14 @@ public partial class App
     private bool SafeStartupEnabled()
     {
         try { return _startup!.IsEnabled(); } catch { return false; }
+    }
+
+    private void SetTopMostFromTray(bool on)
+    {
+        if (_settings.AlwaysOnTop == on) return;
+        SetTopMost(on);
+        _store.Save(_settings);
+        _bridge?.Send("settings", _settings with { LaunchWithWindows = _launchEnabled });
     }
 
     private void SetTopMost(bool on)

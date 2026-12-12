@@ -32,12 +32,13 @@ public sealed class PresentMonTracker(string exePath, IProcessRunner runner, Fun
     private int? _target;
     private int _starts;
     private TimeSpan? _exitedAt;
+    private bool _disposed;
 
     public void Track(int? processId)
     {
         lock (_gate)
         {
-            if (processId == _target) return;
+            if (_disposed || processId == _target) return;
             Stop();
             _target = processId;
             _starts = 0;
@@ -103,7 +104,12 @@ public sealed class PresentMonTracker(string exePath, IProcessRunner runner, Fun
 
     public void Dispose()
     {
-        lock (_gate) Stop();
+        lock (_gate)
+        {
+            _disposed = true;
+            _target = null;
+            Stop();
+        }
     }
 }
 
