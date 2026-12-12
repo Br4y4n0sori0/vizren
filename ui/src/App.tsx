@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useAppState } from "./store";
 import { TitleBar, type View } from "./chrome/TitleBar";
 import { CockpitView } from "./cockpit/CockpitView";
+import { PerformanceView } from "./performance/PerformanceView";
 
 export function App() {
   const frame = useAppState((s) => s.frame);
@@ -14,6 +15,7 @@ export function App() {
       <TitleBar frame={frame} view={view} onView={setView} onSettings={() => setSettingsOpen((o) => !o)} />
       {!frame && <div className="waiting">Reading sensors…</div>}
       {frame && view === "cockpit" && <CockpitView frame={frame} settings={settings} />}
+      {frame && view === "perf" && <PerformanceView frame={frame} />}
     </div>
   );
 }
