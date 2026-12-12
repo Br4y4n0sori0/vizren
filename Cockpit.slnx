@@ -10,4 +10,7 @@
     <Project Path="tests/Cockpit.Domain.Tests/Cockpit.Domain.Tests.csproj" />
     <Project Path="tests/Cockpit.Infrastructure.Tests/Cockpit.Infrastructure.Tests.csproj" />
   </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/Cockpit.SensorDump/Cockpit.SensorDump.csproj" />
+  </Folder>
 </Solution>

@@ -1,0 +1,16 @@
+[
+  {"HardwareType":"Cpu","HardwareName":"AMD Ryzen 7 5800XT","SensorType":"Temperature","SensorName":"Core (Tctl/Tdie)","Value":66.5},
+  {"HardwareType":"Cpu","HardwareName":"AMD Ryzen 7 5800XT","SensorType":"Power","SensorName":"Package","Value":78.2},
+  {"HardwareType":"Cpu","HardwareName":"AMD Ryzen 7 5800XT","SensorType":"Clock","SensorName":"Cores (Average)","Value":4410},
+  {"HardwareType":"Cpu","HardwareName":"AMD Ryzen 7 5800XT","SensorType":"Load","SensorName":"CPU Total","Value":53},
+  {"HardwareType":"Motherboard","HardwareName":"ROG STRIX B550-F GAMING (WI-FI)","SensorType":"Fan","SensorName":"Chassis Fan #1","Value":900},
+  {"HardwareType":"SuperIO","HardwareName":"Nuvoton NCT6798D","SensorType":"Fan","SensorName":"CPU Fan","Value":1403},
+  {"HardwareType":"SuperIO","HardwareName":"Nuvoton NCT6798D","SensorType":"Fan","SensorName":"CPU Optional Fan","Value":0},
+  {"HardwareType":"SuperIO","HardwareName":"Nuvoton NCT6798D","SensorType":"Fan","SensorName":"Chassis Fan #2","Value":0},
+  {"HardwareType":"SuperIO","HardwareName":"Nuvoton NCT6798D","SensorType":"Fan","SensorName":"Chassis Fan #3","Value":850},
+  {"HardwareType":"GpuAmd","HardwareName":"AMD Radeon RX 6600 XT","SensorType":"Fan","SensorName":"GPU Fan","Value":2117},
+  {"HardwareType":"Storage","HardwareName":"Samsung SSD 980 1TB","SensorType":"Throughput","SensorName":"Read Rate","Value":52428800},
+  {"HardwareType":"Storage","HardwareName":"Samsung SSD 980 1TB","SensorType":"Throughput","SensorName":"Write Rate","Value":10485760},
+  {"HardwareType":"Storage","HardwareName":"Samsung SSD 980 1TB","SensorType":"Load","SensorName":"Total Activity","Value":12},
+  {"HardwareType":"Storage","HardwareName":"Samsung SSD 980 1TB","SensorType":"Temperature","SensorName":"Temperature","Value":44}
+]
