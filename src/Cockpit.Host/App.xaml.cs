@@ -1,5 +1,5 @@
 using System.IO;
-﻿using System.Diagnostics;
+using System.Diagnostics;
 using System.Windows;
 using System.Windows.Threading;
 using Cockpit.Application;
@@ -27,6 +27,7 @@ public partial class App
     private Settings _settings = Settings.Default;
     private DispatcherTimer? _visibilityTimer;
     private bool _hidden;
+    private bool _exiting;
 
     protected override async void OnStartup(StartupEventArgs e)
     {
@@ -55,7 +56,13 @@ public partial class App
             if (_window.WindowState == WindowState.Minimized) _window.Hide();   // minimize goes to tray
             UpdateVisibility();
         };
-        _window.Closing += (_, _) => SavePlacement();
+        _window.Closing += (_, e) =>
+        {
+            // Alt+F4 or taskbar "Close window": exit cleanly instead of leaving a windowless process behind.
+            if (_exiting) return;
+            e.Cancel = true;
+            ExitApp();
+        };
         _window.Show();
 
         await _window.InitializeWebAsync(_bridge.OnMessage);
@@ -186,6 +193,8 @@ public partial class App
 
     private void ExitApp()
     {
+        if (_exiting) return;
+        _exiting = true;
         SavePlacement();
         _cts.Cancel();
         _visibilityTimer?.Stop();

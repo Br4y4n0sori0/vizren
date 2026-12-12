@@ -167,4 +167,30 @@ public class SamplerTests
         s.Tick();
         Assert.False(_sink.Last.DriverAvailable);
     }
+    [Fact]
+    public void ActiveGame_IsKept_WhenAnotherAppTakesForeground()
+    {
+        var s = NewSampler();
+        _sensors.Set(gpuLoad: 95);
+        _detector.Candidate = new GameCandidate(42, "Cyberpunk2077.exe");
+        TickFor(s, 4);
+        _detector.Candidate = new GameCandidate(7, "notepad.exe");
+        TickFor(s, 6);
+        Assert.Equal(42, _fps.Tracked);
+        Assert.Equal("Cyberpunk2077.exe", _sink.Last.ModeTag);
+        Assert.DoesNotContain(7, _fps.TrackCalls);
+    }
+
+    [Fact]
+    public void NewCandidate_ReplacesGame_AfterBeingSeenFor10s()
+    {
+        var s = NewSampler();
+        _sensors.Set(gpuLoad: 95);
+        _detector.Candidate = new GameCandidate(42, "Cyberpunk2077.exe");
+        TickFor(s, 4);
+        _detector.Candidate = new GameCandidate(43, "Doom.exe");
+        TickFor(s, 12);
+        Assert.Equal(43, _fps.Tracked);
+        Assert.Equal("Doom.exe", _sink.Last.ModeTag);
+    }
 }

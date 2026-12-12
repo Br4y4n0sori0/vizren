@@ -37,6 +37,8 @@ public sealed class Sampler
     private TimeSpan? _lastPoll;
     private GameCandidate? _game;
     private TimeSpan _gameLastSeen;
+    private GameCandidate? _pending;
+    private TimeSpan _pendingSince;
     private IReadOnlyList<string> _devToolNames = [];
 
     public Sampler(ISensorSource sensors, IFpsSource fps, IGameCandidateDetector detector, IDevToolScanner devTools,
@@ -149,10 +151,31 @@ public sealed class Sampler
         if (!_settings.AutoDetectGames) return;
 
         var candidate = _detector.Poll(gpuLoad);
-        if (candidate is not null)
+        if (candidate is null || candidate.ProcessId == _game?.ProcessId)
+        {
+            _pending = null;
+            if (candidate is not null) _gameLastSeen = now;
+            ExpireGame(now);
+            return;
+        }
+        if (_game is null)
         {
             _gameLastSeen = now;
-            if (_game?.ProcessId != candidate.ProcessId) SetGame(candidate);
+            SetGame(candidate);
+            return;
+        }
+        // Another app is in front while a game is active: keep the game until it is lost,
+        // or until the newcomer has stayed the candidate for GameLostAfter.
+        if (_pending?.ProcessId != candidate.ProcessId)
+        {
+            _pending = candidate;
+            _pendingSince = now;
+        }
+        if (now - _pendingSince >= GameLostAfter)
+        {
+            _pending = null;
+            _gameLastSeen = now;
+            SetGame(candidate);
             return;
         }
         ExpireGame(now);

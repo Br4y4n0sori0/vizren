@@ -143,3 +143,51 @@ public class AlertEvaluatorTests
     public void Alert_WarnOnly_NoBanner() =>
         Assert.Null(_eval.Evaluate(States((MetricId.GpuTemp, MetricState.Warn)), Snap(gpuTemp: 80), false, false, null, null));
 }
+
+public class ThrottleLatchTests
+{
+    private static TimeSpan T(double s) => TimeSpan.FromSeconds(s);
+
+    private static ThrottleDetector Throttling()
+    {
+        var d = new ThrottleDetector();
+        d.Update(T(0), 2589, 99, MetricState.Ok);
+        d.Update(T(1), 2105, 99, MetricState.Hot);
+        Assert.True(d.Update(T(2), 2105, 99, MetricState.Hot));
+        return d;
+    }
+
+    [Fact]
+    public void Throttle_SingleCleanSample_StaysLatched()
+    {
+        var d = Throttling();
+        Assert.True(d.Update(T(3), 2105, 85, MetricState.Hot));    // load jitter
+        Assert.True(d.Update(T(4), 2105, 99, MetricState.Warn));
+    }
+
+    [Fact]
+    public void Throttle_Sustained_DoesNotClearWhenWindowExpires()
+    {
+        var d = Throttling();
+        for (int s = 3; s <= 60; s++) Assert.True(d.Update(T(s), 2105, 99, MetricState.Hot));
+        Assert.Equal(2589, d.RecentMaxClock);
+    }
+
+    [Fact]
+    public void Throttle_ClearsAfterThreeCleanSamples()
+    {
+        var d = Throttling();
+        Assert.True(d.Update(T(3), 2105, 40, MetricState.Ok));
+        Assert.True(d.Update(T(4), 2105, 40, MetricState.Ok));
+        Assert.False(d.Update(T(5), 2105, 40, MetricState.Ok));
+    }
+
+    [Fact]
+    public void Throttle_ClockRecovered_CountsAsClean()
+    {
+        var d = Throttling();
+        d.Update(T(3), 2580, 99, MetricState.Hot);
+        d.Update(T(4), 2580, 99, MetricState.Hot);
+        Assert.False(d.Update(T(5), 2580, 99, MetricState.Hot));
+    }
+}
