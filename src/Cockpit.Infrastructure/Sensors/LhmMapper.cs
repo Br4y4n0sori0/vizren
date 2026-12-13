@@ -90,7 +90,9 @@ public static partial class LhmMapper
         var board = all.Where(s => s.SensorType == "Fan" && s.HardwareType is "Motherboard" or "SuperIO" && V(s) > 0)
             .OrderBy(s => s.SensorName, StringComparer.Ordinal).ToList();
 
-        var cpu = board.FirstOrDefault(s => s.SensorName.Contains("CPU", StringComparison.OrdinalIgnoreCase));
+        // Unknown boards get generic "Fan #N" names. On Nuvoton chips FAN2 is the CPUFAN header by the chip's own pinout.
+        var cpu = board.FirstOrDefault(s => s.SensorName.Contains("CPU", StringComparison.OrdinalIgnoreCase))
+                  ?? board.FirstOrDefault(s => s.SensorName == "Fan #2" && s.HardwareName.StartsWith("Nuvoton", StringComparison.Ordinal));
         if (cpu is not null) fans.Add(new FanReading("CPU", V(cpu)));
 
         var gpuFan = PickGpu(all).FirstOrDefault(s => s.SensorType == "Fan");
@@ -113,7 +115,7 @@ public static partial class LhmMapper
         {
             var d = g.ToList();
             return new DiskReading(
-                g.Key,
+                g.Key.Trim(),   // LHM pads some model names with a trailing space
                 Find(d, "Throughput", "Read Rate") / BytesPerMB,
                 Find(d, "Throughput", "Write Rate") / BytesPerMB,
                 Find(d, "Load", "Total Activity"),
