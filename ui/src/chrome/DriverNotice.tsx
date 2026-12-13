@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { send } from "../bridge";
 
-const KEY = "cockpit.driverNoticeDismissed";
+const KEY = "vizren.driverNoticeDismissed";
 
 /** Explains missing CPU temperature/power/fans when the PawnIO driver is absent. Dismissal lasts for this session. */
 export function DriverNotice({ driverAvailable }: { driverAvailable: boolean }) {
@@ -17,7 +17,7 @@ export function DriverNotice({ driverAvailable }: { driverAvailable: boolean }) 
     <div className="notice" role="status">
       <div>
         <b>CPU temperature, power and fan speeds need the PawnIO driver.</b>
-        <span>Install it once, then restart Cockpit. Everything else works without it.</span>
+        <span>Install it once, then restart Vizren. Everything else works without it.</span>
       </div>
       <button className="primary" onClick={() => send({ type: "openPawnIoPage" })}>Get PawnIO</button>
       <button aria-label="Dismiss" className="ghost" onClick={dismiss}>✕</button>

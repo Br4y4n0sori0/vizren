@@ -1,0 +1,48 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs"
+     xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui">
+  <Package Name="Vizren" Manufacturer="Vizren" Version="$(var.ProductVersion)"
+           UpgradeCode="6F3E2B8C-4D1A-4E7B-9C5F-2A8D7E1B3C40" Scope="perMachine" Compressed="yes">
+
+    <MajorUpgrade DowngradeErrorMessage="A newer version of Vizren is already installed." />
+    <MediaTemplate EmbedCab="yes" CompressionLevel="high" />
+
+    <!-- Advertised shortcuts need the icon to carry the key file's extension (ICE50). -->
+    <Icon Id="VizrenIcon.exe" SourceFile="$(var.PublishDir)Vizren.exe" />
+    <Property Id="ARPPRODUCTICON" Value="VizrenIcon.exe" />
+    <Property Id="ARPURLINFOABOUT" Value="https://github.com/" />
+
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="INSTALLFOLDER" Name="Vizren" />
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder" />
+    <StandardDirectory Id="DesktopFolder" />
+
+    <DirectoryRef Id="INSTALLFOLDER">
+      <Component Id="MainExe" Guid="A1C9E5D2-7B3F-4A68-8E21-5D4C3B2A1F90">
+        <File Id="VizrenExe" Source="$(var.PublishDir)Vizren.exe" KeyPath="yes">
+          <Shortcut Id="StartMenuShortcut" Directory="ProgramMenuFolder" Name="Vizren"
+                    WorkingDirectory="INSTALLFOLDER" Icon="VizrenIcon.exe" Advertise="yes" />
+          <Shortcut Id="DesktopShortcut" Directory="DesktopFolder" Name="Vizren"
+                    WorkingDirectory="INSTALLFOLDER" Icon="VizrenIcon.exe" Advertise="yes" />
+        </File>
+      </Component>
+    </DirectoryRef>
+
+    <!-- "Launch with Windows" creates a scheduled task; remove it on uninstall so it never points at a missing exe. -->
+    <SetProperty Id="RemoveStartupTask" Value="&quot;[System64Folder]schtasks.exe&quot; /delete /tn Vizren /f"
+                 Before="RemoveStartupTask" Sequence="execute" />
+    <CustomAction Id="RemoveStartupTask" BinaryRef="Wix4UtilCA_X64" DllEntry="WixQuietExec64"
+                  Execute="deferred" Impersonate="no" Return="ignore" />
+    <InstallExecuteSequence>
+      <Custom Action="RemoveStartupTask" Before="RemoveFiles" Condition="REMOVE=&quot;ALL&quot; AND NOT UPGRADINGPRODUCTCODE" />
+    </InstallExecuteSequence>
+
+    <Feature Id="Main" Title="Vizren" Level="1">
+      <ComponentRef Id="MainExe" />
+      <ComponentGroupRef Id="PublishedFiles" />
+    </Feature>
+
+    <ui:WixUI Id="WixUI_InstallDir" InstallDirectory="INSTALLFOLDER" />
+    <WixVariable Id="WixUILicenseRtf" Value="License.rtf" />
+  </Package>
+</Wix>

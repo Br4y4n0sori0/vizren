@@ -7,3 +7,4 @@ ui/dist/
 .vs/
 TestResults/
 *.tsbuildinfo
+artifacts/

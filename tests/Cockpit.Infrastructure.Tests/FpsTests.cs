@@ -194,7 +194,7 @@ public class GameDetectionRulesTests
     [InlineData("explorer.exe")]
     [InlineData("Code.exe")]
     [InlineData("WindowsTerminal.exe")]
-    [InlineData("Cockpit.Host.exe")]
+    [InlineData("Vizren.exe")]
     public void Detector_ExcludesBrowserAndTools(string exe) =>
         Assert.False(GameCandidateDetector.IsCandidate(exe, fullscreen: true, gpuLoad: 99));
 

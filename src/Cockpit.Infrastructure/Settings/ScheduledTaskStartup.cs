@@ -12,7 +12,7 @@ namespace Cockpit.Infrastructure.Settings;
 /// </summary>
 public sealed class ScheduledTaskStartup(string exePath) : IStartupRegistrar
 {
-    public const string TaskName = "Cockpit";
+    public const string TaskName = "Vizren";
     private static readonly XNamespace Ns = "http://schemas.microsoft.com/windows/2004/02/mit/task";
 
     public bool IsEnabled() => Run($"/query /tn {TaskName}") == 0;
@@ -45,7 +45,7 @@ public sealed class ScheduledTaskStartup(string exePath) : IStartupRegistrar
     {
         var doc = new XDocument(
             new XElement(Ns + "Task", new XAttribute("version", "1.2"),
-                new XElement(Ns + "RegistrationInfo", new XElement(Ns + "Description", "Starts Cockpit at sign-in.")),
+                new XElement(Ns + "RegistrationInfo", new XElement(Ns + "Description", "Starts Vizren at sign-in.")),
                 new XElement(Ns + "Triggers",
                     new XElement(Ns + "LogonTrigger",
                         new XElement(Ns + "Enabled", "true"),

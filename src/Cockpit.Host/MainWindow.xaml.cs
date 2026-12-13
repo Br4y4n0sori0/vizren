@@ -20,7 +20,7 @@ public partial class MainWindow : Window
 
     public async Task InitializeWebAsync(Action<string> onMessage)
     {
-        var dataDir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Cockpit", "WebView2");
+        var dataDir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Vizren", "WebView2");
         var env = await CoreWebView2Environment.CreateAsync(userDataFolder: dataDir);
         await Web.EnsureCoreWebView2Async(env);
 

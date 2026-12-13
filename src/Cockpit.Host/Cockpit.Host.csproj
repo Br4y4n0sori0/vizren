@@ -5,7 +5,10 @@
     <UseWPF>true</UseWPF>
     <UseWindowsForms>true</UseWindowsForms>
     <ApplicationManifest>app.manifest</ApplicationManifest>
-    <AssemblyName>Cockpit.Host</AssemblyName>
+    <AssemblyName>Vizren</AssemblyName>
+    <Product>Vizren</Product>
+    <Version>1.0.0</Version>
+    <ApplicationIcon>Assets\vizren.ico</ApplicationIcon>
     <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
   </PropertyGroup>
 
