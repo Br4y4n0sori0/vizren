@@ -60,7 +60,9 @@ public class PresentMonTrackerTests
     {
         public bool Killed { get; private set; }
         public bool HasExited { get; set; }
-        public void Dispose() { Killed = true; HasExited = true; }
+        /// <summary>Runs inside Dispose, like Process.Dispose waiting for its output reader thread.</summary>
+        public Action? OnDispose;
+        public void Dispose() { OnDispose?.Invoke(); Killed = true; HasExited = true; }
     }
 
     private sealed class FakeRunner : IProcessRunner
@@ -115,6 +117,26 @@ public class PresentMonTrackerTests
         t.Track(null);
         Assert.True(p.Killed);
         Assert.Null(t.Current());
+    }
+
+    [Fact]
+    public async Task Tracker_Stop_DoesNotDeadlockWithPendingOutputLine()
+    {
+        var t = NewTracker();
+        t.Track(4242);
+        // Disposing the process waits for the reader thread, which is delivering one last line.
+        _runner.Last!.OnDispose = () =>
+        {
+            var reader = new Thread(() => _runner.OnLine!("game.exe,1,0x1,DXGI,0,0,1,x,1,6.9")) { IsBackground = true };
+            reader.Start();
+            reader.Join();
+        };
+        _runner.Last.HasExited = false;
+
+        var stop = Task.Run(() => t.Track(null));
+        var finished = await Task.WhenAny(stop, Task.Delay(TimeSpan.FromSeconds(3)));
+        Assert.True(finished == stop, "Track(null) deadlocked");
+        Assert.True(_runner.Last.Killed);
     }
 
     [Fact]
