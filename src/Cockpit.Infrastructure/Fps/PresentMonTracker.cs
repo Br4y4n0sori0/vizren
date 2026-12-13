@@ -33,30 +33,46 @@ public sealed class PresentMonTracker(string exePath, IProcessRunner runner, Fun
     private int _starts;
     private TimeSpan? _exitedAt;
     private bool _disposed;
+    private int _generation;   // bumps per started process; late callbacks from older ones are ignored
 
     public void Track(int? processId)
     {
+        IRunningProcess? old;
         lock (_gate)
         {
             if (_disposed || processId == _target) return;
-            Stop();
+            old = Detach();
             _target = processId;
             _starts = 0;
             if (processId is not null) StartLocked();
         }
+        // Outside the lock: disposing a Process waits for its output reader, which needs the lock to deliver a line.
+        old?.Dispose();
     }
 
     public FpsReading? Current()
     {
-        lock (_gate)
+        IRunningProcess? exited = null;
+        try
         {
-            if (_target is null) return null;
-            if (_process is null || _process.HasExited)
+            lock (_gate)
             {
-                if (_exitedAt is { } at && _starts < MaxStartsPerTarget && clock() - at >= RestartDelay) StartLocked();
-                return null;
+                if (_target is null) return null;
+                if (_process is null || _process.HasExited)
+                {
+                    if (_exitedAt is { } at && _starts < MaxStartsPerTarget && clock() - at >= RestartDelay)
+                    {
+                        exited = _process;
+                        StartLocked();
+                    }
+                    return null;
+                }
+                return _stats.Current(clock());
             }
-            return _stats.Current(clock());
+        }
+        finally
+        {
+            exited?.Dispose();   // outside the lock, see Track
         }
     }
 
@@ -67,9 +83,10 @@ public sealed class PresentMonTracker(string exePath, IProcessRunner runner, Fun
         _parser = new PresentMonCsvParser();
         _stats.Clear();
         var target = _target;
+        var generation = ++_generation;
         try
         {
-            _process = runner.Start(exePath, string.Format(ArgsFormat, target), OnLine, () => OnExit(target));
+            _process = runner.Start(exePath, string.Format(ArgsFormat, target), line => OnLine(generation, line), () => OnExit(generation));
         }
         catch
         {
@@ -78,38 +95,43 @@ public sealed class PresentMonTracker(string exePath, IProcessRunner runner, Fun
         }
     }
 
-    private void OnLine(string line)
+    private void OnLine(int generation, string line)
     {
         lock (_gate)
         {
+            if (generation != _generation || _process is null) return;
             if (_parser.TryParse(line, out var frame)) _stats.AddFrame(clock(), frame.FrameTimeMs);
         }
     }
 
-    private void OnExit(int? target)
+    private void OnExit(int generation)
     {
         lock (_gate)
         {
-            if (target == _target) _exitedAt = clock();
+            if (generation == _generation && _process is not null) _exitedAt = clock();
         }
     }
 
-    private void Stop()
+    /// <summary>Forgets the current process under the lock; the caller disposes it after releasing the lock.</summary>
+    private IRunningProcess? Detach()
     {
-        _process?.Dispose();
+        var old = _process;
         _process = null;
         _exitedAt = null;
         _stats.Clear();
+        return old;
     }
 
     public void Dispose()
     {
+        IRunningProcess? old;
         lock (_gate)
         {
             _disposed = true;
             _target = null;
-            Stop();
+            old = Detach();
         }
+        old?.Dispose();
     }
 }
 
