@@ -15,7 +15,7 @@ public sealed class GameCandidateDetector : IGameCandidateDetector
     private static readonly HashSet<string> Excluded = new(StringComparer.OrdinalIgnoreCase)
     {
         // shell and this app
-        "explorer.exe", "Cockpit.Host.exe", "ShellExperienceHost.exe", "StartMenuExperienceHost.exe", "SearchHost.exe", "LockApp.exe",
+        "explorer.exe", "Vizren.exe", "ShellExperienceHost.exe", "StartMenuExperienceHost.exe", "SearchHost.exe", "LockApp.exe",
         "ApplicationFrameHost.exe", "TextInputHost.exe", "dwm.exe",
         // browsers
         "chrome.exe", "msedge.exe", "firefox.exe", "brave.exe", "opera.exe", "vivaldi.exe", "arc.exe",

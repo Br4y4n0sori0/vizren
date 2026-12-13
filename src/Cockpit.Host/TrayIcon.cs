@@ -22,7 +22,7 @@ public sealed class TrayIcon : IDisposable
         _icon = new Forms.NotifyIcon
         {
             Icon = System.Drawing.Icon.ExtractAssociatedIcon(Environment.ProcessPath!) ?? System.Drawing.SystemIcons.Application,
-            Text = "Cockpit",
+            Text = "Vizren",
             ContextMenuStrip = menu,
             Visible = true,
         };

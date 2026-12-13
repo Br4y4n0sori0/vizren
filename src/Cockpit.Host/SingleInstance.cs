@@ -3,8 +3,8 @@ namespace Cockpit.Host;
 /// <summary>One app instance per user session; a second launch asks the first to show its window.</summary>
 public sealed class SingleInstance : IDisposable
 {
-    private const string MutexName = @"Local\Cockpit.SingleInstance";
-    private const string EventName = @"Local\Cockpit.Activate";
+    private const string MutexName = @"Local\Vizren.SingleInstance";
+    private const string EventName = @"Local\Vizren.Activate";
 
     private readonly Mutex _mutex;
     private readonly EventWaitHandle _activate;

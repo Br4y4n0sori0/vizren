@@ -21,7 +21,7 @@ public interface IProcessRunner
 public sealed class PresentMonTracker(string exePath, IProcessRunner runner, Func<TimeSpan> clock) : IFpsSource, IDisposable
 {
     // Flags verified against `PresentMon.exe --help` of the bundled 2.6.1 console build.
-    private const string ArgsFormat = "--process_id {0} --output_stdout --no_console_stats --v2_metrics --no_track_input --stop_existing_session --terminate_on_proc_exit --session_name Cockpit";
+    private const string ArgsFormat = "--process_id {0} --output_stdout --no_console_stats --v2_metrics --no_track_input --stop_existing_session --terminate_on_proc_exit --session_name Vizren";
     public static readonly TimeSpan RestartDelay = TimeSpan.FromSeconds(5);
     public const int MaxStartsPerTarget = 3;
 

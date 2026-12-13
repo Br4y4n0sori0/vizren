@@ -41,6 +41,7 @@ public partial class App
             return;
         }
 
+        MigrateLegacySettings();
         _settings = _store.Load();
         _startup = new ScheduledTaskStartup(Environment.ProcessPath!);
         _ = Task.Run(() => _launchEnabled = SafeStartupEnabled());   // schtasks is slow: keep it off the UI thread
@@ -74,9 +75,9 @@ public partial class App
         catch (Exception ex)
         {
             MessageBox.Show(
-                "Cockpit could not start its display (Microsoft Edge WebView2 Runtime missing or broken).\n\n" +
-                "Install the WebView2 Runtime from Microsoft and start Cockpit again.\n\n" + ex.Message,
-                "Cockpit", MessageBoxButton.OK, MessageBoxImage.Error);
+                "Vizren could not start its display (Microsoft Edge WebView2 Runtime missing or broken).\n\n" +
+                "Install the WebView2 Runtime from Microsoft and start Vizren again.\n\n" + ex.Message,
+                "Vizren", MessageBoxButton.OK, MessageBoxImage.Error);
             ExitApp();
             return;
         }
@@ -105,6 +106,20 @@ public partial class App
             }
             ct.WaitHandle.WaitOne(period);
         }
+    }
+
+    /// <summary>The app was called Cockpit before: carry its settings over once.</summary>
+    private static void MigrateLegacySettings()
+    {
+        var legacy = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Cockpit", "settings.json");
+        try
+        {
+            if (File.Exists(JsonSettingsStore.DefaultPath) || !File.Exists(legacy)) return;
+            Directory.CreateDirectory(Path.GetDirectoryName(JsonSettingsStore.DefaultPath)!);
+            File.Copy(legacy, JsonSettingsStore.DefaultPath);
+        }
+        catch (IOException) { }
+        catch (UnauthorizedAccessException) { }
     }
 
     private void WireBridge()

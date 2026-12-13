@@ -23,7 +23,7 @@ export function TitleBar({ frame, view, onView, onSettings }: Props) {
 
   return (
     <header className="titlebar" onMouseDown={onMouseDown}>
-      <span className="brand">COCKPIT</span>
+      <span className="brand">VIZREN</span>
       <span className={`live${frame ? "" : " off"}`} />
       <div className="tabs" role="tablist">
         <button role="tab" aria-selected={view === "cockpit"} className={view === "cockpit" ? "on" : ""} onClick={() => onView("cockpit")}>COCKPIT</button>

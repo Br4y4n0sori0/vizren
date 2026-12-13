@@ -22,7 +22,7 @@ public static class CockpitJson
 public sealed class JsonSettingsStore(string path) : ISettingsStore
 {
     public static string DefaultPath { get; } =
-        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Cockpit", "settings.json");
+        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Vizren", "settings.json");
 
     public AppSettings Load()
     {
