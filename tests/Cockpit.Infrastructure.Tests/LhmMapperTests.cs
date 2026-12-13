@@ -14,7 +14,10 @@ public class LhmMapperTests
 
     private static List<SensorSample> Real() => Load("lhm-nonadmin-real.json");
 
-    // Non-admin snapshot merged with the admin-only sensors (admin values replace real ones of the same key).
+    // Elevated dump from the user's machine (PawnIO installed): Nuvoton NCT6798D with generic fan names.
+    private static List<SensorSample> RealAdmin() => Load("lhm-admin-real.json");
+
+    // Non-admin snapshot merged with synthetic admin sensors for a board whose fans have BIOS labels.
     private static List<SensorSample> Admin()
     {
         var admin = Load("lhm-admin-assumed.json");
@@ -147,5 +150,30 @@ public class LhmMapperTests
             new("GpuNvidia", "NVIDIA GeForce RTX 4070", "Temperature", "GPU Core", 62),
         };
         Assert.Equal(62, LhmMapper.Map(samples, Stats).Gpu.TempC);
+    }
+    [Fact]
+    public void Map_RealAdmin_Cpu()
+    {
+        var s = LhmMapper.Map(RealAdmin(), Stats);
+        Assert.Equal(61.875, s.Cpu.TempC!.Value, 3);
+        Assert.Equal(48.4, s.Cpu.PowerW!.Value, 1);
+        Assert.Equal(4105, s.Cpu.ClockMhz);
+    }
+
+    [Fact]
+    public void Map_RealAdmin_NuvotonGenericFan2_IsCpuFan()
+    {
+        var s = LhmMapper.Map(RealAdmin(), Stats);
+        Assert.Equal(new[] { "CPU", "GPU" }, s.Fans.Select(f => f.Label));
+        Assert.Equal(2288.1, s.Fans[0].Rpm!.Value, 1);
+        Assert.Equal(0, s.Fans[1].Rpm);
+    }
+
+    [Fact]
+    public void Map_RealAdmin_DiskNamesTrimmed()
+    {
+        var s = LhmMapper.Map(RealAdmin(), Stats);
+        Assert.Equal(new[] { "TOSHIBA MQ01ABD100", "KINGSTON SA400S37240G", "ADATA SU650NS38" }, s.Disks.Select(d => d.Name));
+        Assert.Equal(38, s.Disks[1].TempC);
     }
 }

@@ -1,0 +1,3040 @@
+﻿[
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Control",
+    "SensorName": "Fan #1",
+    "Value": 80.78432
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Control",
+    "SensorName": "Fan #2",
+    "Value": 80.78432
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Control",
+    "SensorName": "Fan #3",
+    "Value": 80.78432
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Control",
+    "SensorName": "Fan #4",
+    "Value": 80.78432
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Control",
+    "SensorName": "Fan #5",
+    "Value": 60
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Control",
+    "SensorName": "Fan #6",
+    "Value": 100
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Control",
+    "SensorName": "Fan #7",
+    "Value": 100
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Voltage",
+    "SensorName": "Vcore",
+    "Value": 1.1520001
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Voltage",
+    "SensorName": "\u002B5V",
+    "Value": 5
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Voltage",
+    "SensorName": "AVCC",
+    "Value": 3.3760002
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Voltage",
+    "SensorName": "\u002B3.3V",
+    "Value": 3.3120003
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Voltage",
+    "SensorName": "\u002B12V",
+    "Value": 12
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Voltage",
+    "SensorName": "Voltage #6",
+    "Value": 0.82400006
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Voltage",
+    "SensorName": "Voltage #7",
+    "Value": 0.264
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Voltage",
+    "SensorName": "\u002B3V Standby",
+    "Value": 3.3760002
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Voltage",
+    "SensorName": "CMOS Battery",
+    "Value": 3.2640002
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Voltage",
+    "SensorName": "CPU Termination",
+    "Value": 0.90400004
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Voltage",
+    "SensorName": "Voltage #11",
+    "Value": 0.312
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Voltage",
+    "SensorName": "Voltage #12",
+    "Value": 1.024
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Voltage",
+    "SensorName": "Voltage #13",
+    "Value": 1.0400001
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Voltage",
+    "SensorName": "Voltage #14",
+    "Value": 0.384
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Voltage",
+    "SensorName": "Voltage #15",
+    "Value": 0.28800002
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Fan",
+    "SensorName": "Fan #1",
+    "Value": 0
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Fan",
+    "SensorName": "Fan #2",
+    "Value": 2288.1355
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Fan",
+    "SensorName": "Fan #3",
+    "Value": 0
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Fan",
+    "SensorName": "Fan #4",
+    "Value": 0
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Fan",
+    "SensorName": "Fan #5",
+    "Value": 0
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Fan",
+    "SensorName": "Fan #6",
+    "Value": 0
+  },
+  {
+    "HardwareType": "SuperIO",
+    "HardwareName": "Nuvoton NCT6798D",
+    "SensorType": "Fan",
+    "SensorName": "Fan #7",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Core #1",
+    "Value": 13.33
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Core #2",
+    "Value": 22.67
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Core #3",
+    "Value": 6.67
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Core #4",
+    "Value": 4
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Core #5",
+    "Value": 5.26
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Core #6",
+    "Value": 2.63
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Core #7",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Core #8",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Core #9",
+    "Value": 17.11
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Core #10",
+    "Value": 21.33
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Core #11",
+    "Value": 1.33
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Core #12",
+    "Value": 1.33
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Core #13",
+    "Value": 1.33
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Core #14",
+    "Value": 2.67
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Core #15",
+    "Value": 2.67
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Core #16",
+    "Value": 1.33
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Total",
+    "Value": 6.48
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Load",
+    "SensorName": "CPU Core Max",
+    "Value": 22.67
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Power",
+    "SensorName": "Package",
+    "Value": 48.400955
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Cores (Average)",
+    "Value": 4105
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Cores (Average Effective)",
+    "Value": 335
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Core #1",
+    "Value": 4800
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Core #1 (Effective)",
+    "Value": 880.5
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Factor",
+    "SensorName": "Core #1",
+    "Value": 48
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Power",
+    "SensorName": "Core #1 (SMU)",
+    "Value": 4.5896134
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Voltage",
+    "SensorName": "Core #1 VID",
+    "Value": 1.4375
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Core #2",
+    "Value": 3880
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Core #2 (Effective)",
+    "Value": 334
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Factor",
+    "SensorName": "Core #2",
+    "Value": 38.8
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Power",
+    "SensorName": "Core #2 (SMU)",
+    "Value": 2.5758314
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Voltage",
+    "SensorName": "Core #2 VID",
+    "Value": 1.46875
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Core #3",
+    "Value": 3880
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Core #3 (Effective)",
+    "Value": 337
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Factor",
+    "SensorName": "Core #3",
+    "Value": 38.8
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Power",
+    "SensorName": "Core #3 (SMU)",
+    "Value": 2.7851717
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Voltage",
+    "SensorName": "Core #3 VID",
+    "Value": 1.46875
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Core #4",
+    "Value": 3900
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Core #4 (Effective)",
+    "Value": 54
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Factor",
+    "SensorName": "Core #4",
+    "Value": 39
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Power",
+    "SensorName": "Core #4 (SMU)",
+    "Value": 0.88050854
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Voltage",
+    "SensorName": "Core #4 VID",
+    "Value": 1.45625
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Core #5",
+    "Value": 3900
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Core #5 (Effective)",
+    "Value": 780
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Factor",
+    "SensorName": "Core #5",
+    "Value": 39
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Power",
+    "SensorName": "Core #5 (SMU)",
+    "Value": 3.9897141
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Voltage",
+    "SensorName": "Core #5 VID",
+    "Value": 1.45625
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Core #6",
+    "Value": 3840
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Core #6 (Effective)",
+    "Value": 69.5
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Factor",
+    "SensorName": "Core #6",
+    "Value": 38.4
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Power",
+    "SensorName": "Core #6 (SMU)",
+    "Value": 0.8975416
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Voltage",
+    "SensorName": "Core #6 VID",
+    "Value": 1.36875
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Core #7",
+    "Value": 4800
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Core #7 (Effective)",
+    "Value": 162.5
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Factor",
+    "SensorName": "Core #7",
+    "Value": 48
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Power",
+    "SensorName": "Core #7 (SMU)",
+    "Value": 2.1629145
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Voltage",
+    "SensorName": "Core #7 VID",
+    "Value": 1.36875
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Core #8",
+    "Value": 3840
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Core #8 (Effective)",
+    "Value": 63
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Factor",
+    "SensorName": "Core #8",
+    "Value": 38.4
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Power",
+    "SensorName": "Core #8 (SMU)",
+    "Value": 1.1583537
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Voltage",
+    "SensorName": "Core #8 VID",
+    "Value": 1.36875
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Temperature",
+    "SensorName": "Core (Tctl/Tdie)",
+    "Value": 61.875008
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Temperature",
+    "SensorName": "CCD1 (Tdie)",
+    "Value": 52.000004
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Voltage",
+    "SensorName": "Core (SVI2 TFN)",
+    "Value": 1.41875
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Voltage",
+    "SensorName": "SoC (SVI2 TFN)",
+    "Value": 1.0875
+  },
+  {
+    "HardwareType": "Cpu",
+    "HardwareName": "AMD Ryzen 7 5800XT",
+    "SensorType": "Clock",
+    "SensorName": "Bus Speed",
+    "Value": 100.00029
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "Virtual Memory",
+    "SensorType": "Data",
+    "SensorName": "Memory Used",
+    "Value": 18.781048
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "Virtual Memory",
+    "SensorType": "Data",
+    "SensorName": "Memory Available",
+    "Value": 32.097874
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "Virtual Memory",
+    "SensorType": "Load",
+    "SensorName": "Memory",
+    "Value": 36.91322
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "Total Memory",
+    "SensorType": "Data",
+    "SensorName": "Memory Used",
+    "Value": 14.770565
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "Total Memory",
+    "SensorType": "Data",
+    "SensorName": "Memory Available",
+    "Value": 33.108356
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "Total Memory",
+    "SensorType": "Load",
+    "SensorName": "Memory",
+    "Value": 30.84983
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Timing",
+    "SensorName": "tCKAVGmin (Minimum Cycle Time)",
+    "Value": 0.938
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Timing",
+    "SensorName": "tCKAVGmax (Maximum Cycle Time)",
+    "Value": 1.5
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Timing",
+    "SensorName": "tAA (CAS Latency Time)",
+    "Value": 13.5
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Timing",
+    "SensorName": "tRCD (RAS to CAS Delay Time)",
+    "Value": 13.5
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Timing",
+    "SensorName": "tRP (Row Precharge Delay Time)",
+    "Value": 13.5
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Timing",
+    "SensorName": "tRAS (Active to Precharge Delay Time)",
+    "Value": 33
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Timing",
+    "SensorName": "tRC (Active to Active/Refresh Delay Time)",
+    "Value": 46.5
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Timing",
+    "SensorName": "tRFC1 (Refresh Recovery Delay Time)",
+    "Value": 350
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Timing",
+    "SensorName": "tRFC2 (Refresh Recovery Delay Time)",
+    "Value": 260
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Timing",
+    "SensorName": "tRFC4 (Refresh Recovery Delay Time)",
+    "Value": 160
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Timing",
+    "SensorName": "tFAW (Four Activate Window Time)",
+    "Value": 21
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Timing",
+    "SensorName": "tRRD_S (Activate to Activate Delay Time)",
+    "Value": 3.7
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Timing",
+    "SensorName": "tRRD_L (Activate to Activate Delay Time)",
+    "Value": 5.3
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Timing",
+    "SensorName": "tCCD_L (CAS to CAS Delay Time)",
+    "Value": 5.356
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Timing",
+    "SensorName": "tWR (Write Recovery Time)",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Timing",
+    "SensorName": "tWTR_S (Write to Read Time)",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Timing",
+    "SensorName": "tWTR_L (Write to Read Time)",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #0",
+    "SensorType": "Data",
+    "SensorName": "Capacity",
+    "Value": 8
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Timing",
+    "SensorName": "tCKAVGmin (Minimum Cycle Time)",
+    "Value": 0.938
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Timing",
+    "SensorName": "tCKAVGmax (Maximum Cycle Time)",
+    "Value": 1.5
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Timing",
+    "SensorName": "tAA (CAS Latency Time)",
+    "Value": 13.5
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Timing",
+    "SensorName": "tRCD (RAS to CAS Delay Time)",
+    "Value": 13.5
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Timing",
+    "SensorName": "tRP (Row Precharge Delay Time)",
+    "Value": 13.5
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Timing",
+    "SensorName": "tRAS (Active to Precharge Delay Time)",
+    "Value": 33
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Timing",
+    "SensorName": "tRC (Active to Active/Refresh Delay Time)",
+    "Value": 46.5
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Timing",
+    "SensorName": "tRFC1 (Refresh Recovery Delay Time)",
+    "Value": 350
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Timing",
+    "SensorName": "tRFC2 (Refresh Recovery Delay Time)",
+    "Value": 260
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Timing",
+    "SensorName": "tRFC4 (Refresh Recovery Delay Time)",
+    "Value": 160
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Timing",
+    "SensorName": "tFAW (Four Activate Window Time)",
+    "Value": 21
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Timing",
+    "SensorName": "tRRD_S (Activate to Activate Delay Time)",
+    "Value": 3.7
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Timing",
+    "SensorName": "tRRD_L (Activate to Activate Delay Time)",
+    "Value": 5.3
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Timing",
+    "SensorName": "tCCD_L (CAS to CAS Delay Time)",
+    "Value": 5.356
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Timing",
+    "SensorName": "tWR (Write Recovery Time)",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Timing",
+    "SensorName": "tWTR_S (Write to Read Time)",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Timing",
+    "SensorName": "tWTR_L (Write to Read Time)",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #1",
+    "SensorType": "Data",
+    "SensorName": "Capacity",
+    "Value": 8
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Temperature",
+    "SensorName": "DIMM #2",
+    "Value": 40.8125
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Temperature",
+    "SensorName": "Temperature Sensor Resolution",
+    "Value": 0.0625
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Temperature",
+    "SensorName": "Thermal Sensor Low Limit",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Temperature",
+    "SensorName": "Thermal Sensor High Limit",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Temperature",
+    "SensorName": "Thermal Sensor Critical Limit",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Timing",
+    "SensorName": "tCKAVGmin (Minimum Cycle Time)",
+    "Value": 0.75
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Timing",
+    "SensorName": "tCKAVGmax (Maximum Cycle Time)",
+    "Value": 1.5
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Timing",
+    "SensorName": "tAA (CAS Latency Time)",
+    "Value": 13.49
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Timing",
+    "SensorName": "tRCD (RAS to CAS Delay Time)",
+    "Value": 13.49
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Timing",
+    "SensorName": "tRP (Row Precharge Delay Time)",
+    "Value": 13.49
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Timing",
+    "SensorName": "tRAS (Active to Precharge Delay Time)",
+    "Value": 32.125
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Timing",
+    "SensorName": "tRC (Active to Active/Refresh Delay Time)",
+    "Value": 45.74
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Timing",
+    "SensorName": "tRFC1 (Refresh Recovery Delay Time)",
+    "Value": 350
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Timing",
+    "SensorName": "tRFC2 (Refresh Recovery Delay Time)",
+    "Value": 260
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Timing",
+    "SensorName": "tRFC4 (Refresh Recovery Delay Time)",
+    "Value": 160
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Timing",
+    "SensorName": "tFAW (Four Activate Window Time)",
+    "Value": 21
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Timing",
+    "SensorName": "tRRD_S (Activate to Activate Delay Time)",
+    "Value": 3.75
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Timing",
+    "SensorName": "tRRD_L (Activate to Activate Delay Time)",
+    "Value": 6
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Timing",
+    "SensorName": "tCCD_L (CAS to CAS Delay Time)",
+    "Value": 5.356
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Timing",
+    "SensorName": "tWR (Write Recovery Time)",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Timing",
+    "SensorName": "tWTR_S (Write to Read Time)",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Timing",
+    "SensorName": "tWTR_L (Write to Read Time)",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #2",
+    "SensorType": "Data",
+    "SensorName": "Capacity",
+    "Value": 16
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Temperature",
+    "SensorName": "DIMM #3",
+    "Value": 41.8125
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Temperature",
+    "SensorName": "Temperature Sensor Resolution",
+    "Value": 0.0625
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Temperature",
+    "SensorName": "Thermal Sensor Low Limit",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Temperature",
+    "SensorName": "Thermal Sensor High Limit",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Temperature",
+    "SensorName": "Thermal Sensor Critical Limit",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Timing",
+    "SensorName": "tCKAVGmin (Minimum Cycle Time)",
+    "Value": 0.75
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Timing",
+    "SensorName": "tCKAVGmax (Maximum Cycle Time)",
+    "Value": 1.5
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Timing",
+    "SensorName": "tAA (CAS Latency Time)",
+    "Value": 13.49
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Timing",
+    "SensorName": "tRCD (RAS to CAS Delay Time)",
+    "Value": 13.49
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Timing",
+    "SensorName": "tRP (Row Precharge Delay Time)",
+    "Value": 13.49
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Timing",
+    "SensorName": "tRAS (Active to Precharge Delay Time)",
+    "Value": 32.125
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Timing",
+    "SensorName": "tRC (Active to Active/Refresh Delay Time)",
+    "Value": 45.74
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Timing",
+    "SensorName": "tRFC1 (Refresh Recovery Delay Time)",
+    "Value": 350
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Timing",
+    "SensorName": "tRFC2 (Refresh Recovery Delay Time)",
+    "Value": 260
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Timing",
+    "SensorName": "tRFC4 (Refresh Recovery Delay Time)",
+    "Value": 160
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Timing",
+    "SensorName": "tFAW (Four Activate Window Time)",
+    "Value": 21
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Timing",
+    "SensorName": "tRRD_S (Activate to Activate Delay Time)",
+    "Value": 3.75
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Timing",
+    "SensorName": "tRRD_L (Activate to Activate Delay Time)",
+    "Value": 6
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Timing",
+    "SensorName": "tCCD_L (CAS to CAS Delay Time)",
+    "Value": 5.356
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Timing",
+    "SensorName": "tWR (Write Recovery Time)",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Timing",
+    "SensorName": "tWTR_S (Write to Read Time)",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Timing",
+    "SensorName": "tWTR_L (Write to Read Time)",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Memory",
+    "HardwareName": "DIMM #3",
+    "SensorType": "Data",
+    "SensorName": "Capacity",
+    "Value": 16
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "SmallData",
+    "SensorName": "GPU Memory Total",
+    "Value": 8176
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Factor",
+    "SensorName": "Fullscreen FPS",
+    "Value": 0
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "SmallData",
+    "SensorName": "D3D Dedicated Memory Total",
+    "Value": 8147.2188
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "SmallData",
+    "SensorName": "D3D Dedicated Memory Free",
+    "Value": 6116.371
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "SmallData",
+    "SensorName": "D3D Dedicated Memory Used",
+    "Value": 2030.8477
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "SmallData",
+    "SensorName": "D3D Shared Memory Used",
+    "Value": 313.07812
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "SmallData",
+    "SensorName": "D3D Shared Memory Free",
+    "Value": 32330.938
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "SmallData",
+    "SensorName": "D3D Shared Memory Total",
+    "Value": 32644.016
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Load",
+    "SensorName": "D3D 3D",
+    "Value": 15.7253275
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Load",
+    "SensorName": "D3D Copy",
+    "Value": 0.012113462
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Load",
+    "SensorName": "D3D Compute 0",
+    "Value": 0
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Load",
+    "SensorName": "D3D Compute 1",
+    "Value": 0
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Load",
+    "SensorName": "D3D Copy",
+    "Value": 0.34416434
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Load",
+    "SensorName": "D3D Timer 0",
+    "Value": 0
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Load",
+    "SensorName": "D3D Security 1",
+    "Value": 0
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Load",
+    "SensorName": "D3D True Audio 0",
+    "Value": 0
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Load",
+    "SensorName": "D3D Compute 3",
+    "Value": 0
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Load",
+    "SensorName": "D3D High Priority Compute",
+    "Value": 0
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Load",
+    "SensorName": "D3D High Priority 3D",
+    "Value": 0.048496112
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Load",
+    "SensorName": "D3D Video JPEG 0",
+    "Value": 0
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Load",
+    "SensorName": "D3D Video Decode 1",
+    "Value": 0
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Load",
+    "SensorName": "D3D True Audio 1",
+    "Value": 0
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Load",
+    "SensorName": "D3D Video Codec 0",
+    "Value": 0
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "SmallData",
+    "SensorName": "GPU Memory Used",
+    "Value": 2030
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "SmallData",
+    "SensorName": "GPU Memory Free",
+    "Value": 6146
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Power",
+    "SensorName": "GPU Package",
+    "Value": 21
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Clock",
+    "SensorName": "GPU Core",
+    "Value": 759
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Clock",
+    "SensorName": "GPU Memory",
+    "Value": 1988
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Temperature",
+    "SensorName": "GPU Core",
+    "Value": 55
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Temperature",
+    "SensorName": "GPU Hot Spot",
+    "Value": 55
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Fan",
+    "SensorName": "GPU Fan",
+    "Value": 0
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Control",
+    "SensorName": "GPU Fan",
+    "Value": 0
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Voltage",
+    "SensorName": "GPU Core",
+    "Value": 0.66800004
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Load",
+    "SensorName": "GPU Core",
+    "Value": 29
+  },
+  {
+    "HardwareType": "GpuAmd",
+    "HardwareName": "AMD Radeon RX 6600 XT",
+    "SensorType": "Load",
+    "SensorName": "GPU Memory",
+    "Value": 1
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "TOSHIBA MQ01ABD100",
+    "SensorType": "Temperature",
+    "SensorName": "Temperature",
+    "Value": 32
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "TOSHIBA MQ01ABD100",
+    "SensorType": "Factor",
+    "SensorName": "Power On Count",
+    "Value": 5040
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "TOSHIBA MQ01ABD100",
+    "SensorType": "Factor",
+    "SensorName": "Power On Hours",
+    "Value": 21609
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "TOSHIBA MQ01ABD100",
+    "SensorType": "Load",
+    "SensorName": "Used Space",
+    "Value": 18.26368
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "TOSHIBA MQ01ABD100",
+    "SensorType": "Data",
+    "SensorName": "Free Space",
+    "Value": 817.53064
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "TOSHIBA MQ01ABD100",
+    "SensorType": "Data",
+    "SensorName": "Total Space",
+    "Value": 1000.2049
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "TOSHIBA MQ01ABD100",
+    "SensorType": "Load",
+    "SensorName": "Read Activity",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "TOSHIBA MQ01ABD100",
+    "SensorType": "Load",
+    "SensorName": "Write Activity",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "TOSHIBA MQ01ABD100",
+    "SensorType": "Load",
+    "SensorName": "Total Activity",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "TOSHIBA MQ01ABD100",
+    "SensorType": "Throughput",
+    "SensorName": "Read Rate",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "TOSHIBA MQ01ABD100",
+    "SensorType": "Throughput",
+    "SensorName": "Write Rate",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "KINGSTON SA400S37240G ",
+    "SensorType": "Temperature",
+    "SensorName": "Temperature",
+    "Value": 38
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "KINGSTON SA400S37240G ",
+    "SensorType": "Level",
+    "SensorName": "Life",
+    "Value": 65
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "KINGSTON SA400S37240G ",
+    "SensorType": "Data",
+    "SensorName": "Data Read",
+    "Value": 22558
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "KINGSTON SA400S37240G ",
+    "SensorType": "Data",
+    "SensorName": "Data Written",
+    "Value": 21417
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "KINGSTON SA400S37240G ",
+    "SensorType": "Factor",
+    "SensorName": "Power On Count",
+    "Value": 2446
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "KINGSTON SA400S37240G ",
+    "SensorType": "Factor",
+    "SensorName": "Power On Hours",
+    "Value": 7434
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "KINGSTON SA400S37240G ",
+    "SensorType": "Load",
+    "SensorName": "Used Space",
+    "Value": 93.33389
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "KINGSTON SA400S37240G ",
+    "SensorType": "Data",
+    "SensorName": "Free Space",
+    "Value": 16.002487
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "KINGSTON SA400S37240G ",
+    "SensorType": "Data",
+    "SensorName": "Total Space",
+    "Value": 240.0574
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "KINGSTON SA400S37240G ",
+    "SensorType": "Load",
+    "SensorName": "Read Activity",
+    "Value": 1.111026
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "KINGSTON SA400S37240G ",
+    "SensorType": "Load",
+    "SensorName": "Write Activity",
+    "Value": 0.69612163
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "KINGSTON SA400S37240G ",
+    "SensorType": "Load",
+    "SensorName": "Total Activity",
+    "Value": 2.428724
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "KINGSTON SA400S37240G ",
+    "SensorType": "Throughput",
+    "SensorName": "Read Rate",
+    "Value": 497477.6
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "KINGSTON SA400S37240G ",
+    "SensorType": "Throughput",
+    "SensorName": "Write Rate",
+    "Value": 1243262.1
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "ADATA SU650NS38 ",
+    "SensorType": "Temperature",
+    "SensorName": "Temperature",
+    "Value": 35
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "ADATA SU650NS38 ",
+    "SensorType": "Factor",
+    "SensorName": "Power On Count",
+    "Value": 2543
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "ADATA SU650NS38 ",
+    "SensorType": "Factor",
+    "SensorName": "Power On Hours",
+    "Value": 15530
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "ADATA SU650NS38 ",
+    "SensorType": "Load",
+    "SensorName": "Used Space",
+    "Value": 83.74098
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "ADATA SU650NS38 ",
+    "SensorType": "Data",
+    "SensorName": "Free Space",
+    "Value": 39.03099
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "ADATA SU650NS38 ",
+    "SensorType": "Data",
+    "SensorName": "Total Space",
+    "Value": 240.0574
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "ADATA SU650NS38 ",
+    "SensorType": "Load",
+    "SensorName": "Read Activity",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "ADATA SU650NS38 ",
+    "SensorType": "Load",
+    "SensorName": "Write Activity",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "ADATA SU650NS38 ",
+    "SensorType": "Load",
+    "SensorName": "Total Activity",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "ADATA SU650NS38 ",
+    "SensorType": "Throughput",
+    "SensorName": "Read Rate",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Storage",
+    "HardwareName": "ADATA SU650NS38 ",
+    "SensorType": "Throughput",
+    "SensorName": "Write Rate",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-Native WiFi Filter Driver-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-Native WiFi Filter Driver-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-Native WiFi Filter Driver-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-Native WiFi Filter Driver-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-Native WiFi Filter Driver-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-QoS Packet Scheduler-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-QoS Packet Scheduler-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-QoS Packet Scheduler-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-QoS Packet Scheduler-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-QoS Packet Scheduler-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 10-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 5",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 5",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 5",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 5",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 5",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 6",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 6",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 6",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 6",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 6",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 6-QoS Packet Scheduler-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 6-QoS Packet Scheduler-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 6-QoS Packet Scheduler-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 6-QoS Packet Scheduler-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 6-QoS Packet Scheduler-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 6-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 6-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 6-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 6-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 6-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 7",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 7",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 7",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 7",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 7",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 7-QoS Packet Scheduler-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 7-QoS Packet Scheduler-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 7-QoS Packet Scheduler-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 7-QoS Packet Scheduler-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 7-QoS Packet Scheduler-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 7-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 7-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 7-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 7-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 7-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 8",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 8",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 8",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 8",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 8",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 8-QoS Packet Scheduler-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 8-QoS Packet Scheduler-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 8-QoS Packet Scheduler-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 8-QoS Packet Scheduler-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 8-QoS Packet Scheduler-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 8-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 8-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 8-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 8-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 8-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-Native WiFi Filter Driver-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-Native WiFi Filter Driver-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-Native WiFi Filter Driver-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-Native WiFi Filter Driver-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-Native WiFi Filter Driver-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-QoS Packet Scheduler-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-QoS Packet Scheduler-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-QoS Packet Scheduler-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-QoS Packet Scheduler-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-QoS Packet Scheduler-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de \u00E1rea local* 9-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": null
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth 2",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth 2",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth 2",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth 2",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth 2",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": null
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth 3",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth 3",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth 3",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth 3",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth 3",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth 4",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth 4",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth 4",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth 4",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Conexi\u00F3n de red Bluetooth 4",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": null
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": null
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet (depurador de kernel)",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet (depurador de kernel)",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet (depurador de kernel)",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet (depurador de kernel)",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet (depurador de kernel)",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": null
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0.021671552
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0.1416064
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 7620.9697
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 5400.122
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0.010416874
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2-QoS Packet Scheduler-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0.021671552
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2-QoS Packet Scheduler-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0.1416064
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2-QoS Packet Scheduler-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 7621.049
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2-QoS Packet Scheduler-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 5400.178
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2-QoS Packet Scheduler-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0.010416982
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0.021671552
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0.1416064
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 7621.0977
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 5400.213
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0.010417049
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0.021671552
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0.1416064
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 7621.2974
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 5400.354
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Ethernet 2-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0.010417321
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-Native WiFi Filter Driver-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-Native WiFi Filter Driver-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-Native WiFi Filter Driver-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-Native WiFi Filter Driver-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-Native WiFi Filter Driver-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-QoS Packet Scheduler-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-QoS Packet Scheduler-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-QoS Packet Scheduler-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-QoS Packet Scheduler-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-QoS Packet Scheduler-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-Virtual WiFi Filter Driver-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-Virtual WiFi Filter Driver-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-Virtual WiFi Filter Driver-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-Virtual WiFi Filter Driver-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-Virtual WiFi Filter Driver-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-WFP 802.3 MAC Layer LightWeight Filter-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Uploaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Data",
+    "SensorName": "Data Downloaded",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Upload Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Throughput",
+    "SensorName": "Download Speed",
+    "Value": 0
+  },
+  {
+    "HardwareType": "Network",
+    "HardwareName": "Wi-Fi-WFP Native MAC Layer LightWeight Filter-0000",
+    "SensorType": "Load",
+    "SensorName": "Network Utilization",
+    "Value": 0
+  }
+]
